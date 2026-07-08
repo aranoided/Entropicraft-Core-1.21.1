@@ -24,6 +24,7 @@ public class ModItems {
                             .alwaysEdible()
                             .nutrition(1)
                             .saturationModifier(1f)
+                            .usingConvertsTo(BOWL)
                             .build()));
 
     public static void register(IEventBus eventBus) {
