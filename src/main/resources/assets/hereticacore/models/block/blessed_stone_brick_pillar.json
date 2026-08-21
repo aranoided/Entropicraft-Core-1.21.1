@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "hereticacore:block/blessed_stone_brick",
+    "side": "hereticacore:block/blessed_stone_brick"
+  }
+}
