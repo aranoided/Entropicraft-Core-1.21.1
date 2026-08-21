@@ -1,0 +1,19 @@
+{
+  "item.hereticacore.bowl_of_gruel": "Bowl of Gruel",
+
+  "block.hereticacore.backrooms_floor": "Floor",
+  "block.hereticacore.backrooms_ceiling": "Ceiling",
+  "block.hereticacore.backrooms_light": "Light",
+  "block.hereticacore.backrooms_wallpaper": "Wall",
+  "block.hereticacore.balast": "Balast",
+  "block.hereticacore.blessed_stone": "Blessed Stone",
+  "block.hereticacore.blessed_stone_brick": "Blessed Stone Brick",
+  "block.hereticacore.blessed_stone_pillar": "Blessed Stone Pillar",
+  "block.hereticacore.polished_blessed_stone": "Polished Blessed Stone",
+  "block.hereticacore.primordial_debris": "Primordial Debris",
+  "block.hereticacore.primordial_ooze": "Primordial Ooze",
+  "block.hereticacore.undying_crystal": "Undying Crystal",
+
+  "creativetab.hereticacore.heretica_core": "Heretica Core"
+
+}
